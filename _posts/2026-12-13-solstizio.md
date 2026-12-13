@@ -3,7 +3,7 @@
 layout: post
 title: "SOLSTIZIO D'INVERNO Il giorno più corto dell'anno tra scienza, miti e meccanica celeste"
 subtitle: "Perché il giorno più corto dell'anno non coincide né con l'alba più tardiva né con il tramonto più precoce: un viaggio in 5 domande nella meccanica celeste."
-category: [Fisica, Scienze della Terra]
+category: "Fisica, Scienze-della-Terra"
 tags: [astronomia, solstizio d'inverno, tempo]
 cover-img: "/assets/img/copertine/copertina-solstizio.webp"
 thumbnail-img: "/assets/img/copertine/copertina-solstizio.webp"
